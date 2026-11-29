@@ -1,6 +1,6 @@
 {
  "_설명": "홈 살아 있는 지도 — tools-build/flows_derive.py 가 원천에서 계산한다. 흐름은 월 통계를 그린 것이지 실시간 위치가 아니다.",
- "made": "2026-11-15",
+ "made": "2026-11-29",
  "unit": "억 달러",
  "months": [
   {
@@ -2373,7 +2373,7 @@
  ],
  "warehouse_asof": "2026-09-30",
  "checks": {
-  "nat_gap_eok": 1.9,
+  "nat_gap_eok": 2.4,
   "teu_yoy_gap_pp": 0.8
  },
  "exp_change": {
