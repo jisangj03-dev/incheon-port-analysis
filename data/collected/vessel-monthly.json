@@ -4,15 +4,15 @@
  "granularity": "월 · 항만 · 선종(국적선·외국선·연안선) 합계 — 개별 선박 아님",
  "months": [
   "201501",
-  "202609"
+  "202610"
  ],
- "months_n": 141,
+ "months_n": 142,
  "empty_months": [
-  "202610",
-  "202611"
+  "202611",
+  "202612"
  ],
  "failed_months": [],
- "rows": 12957,
- "fetched": "2026-11-10",
+ "rows": 13047,
+ "fetched": "2026-12-02",
  "command": "python tools-build/vessel.py --recent 3"
 }
