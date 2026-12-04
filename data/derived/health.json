@@ -1,6 +1,23 @@
 {
  "_설명": "갱신 무인화 ④ — refresh 가 쓴다. delayed = 지면에 「갱신 지연」 · human = 사람 손 필요(자동경보 이슈). 일시 오류가 재시도로 풀린 것은 여기 없다.",
- "made": "2026-11-10",
- "delayed": [],
- "human": []
+ "made": "2026-12-04",
+ "delayed": [
+  {
+   "id": "osm-reach",
+   "label": "OpenStreetMap 도로망 등시선 · 카카오 내비 대조(우리 재계산)",
+   "pages": [
+    "도달 등시선",
+    "도구 목록"
+   ],
+   "reason": "마지막 확인 2026-10-21(주기 한도 38일 넘음)"
+  }
+ ],
+ "human": [
+  {
+   "id": "osm-reach",
+   "label": "OpenStreetMap 도로망 등시선 · 카카오 내비 대조(우리 재계산)",
+   "reason": "마지막 확인 2026-10-21(주기 한도 38일 넘음)",
+   "fail_kind": "other"
+  }
+ ]
 }
