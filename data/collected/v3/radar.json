@@ -1,13 +1,13 @@
 {
  "_설명": "채용·지원사업 레이더 스냅샷 — tools-build/radar.py(refresh 매일). 규칙 = 선커밋 §6. 항목 글자는 원천 응답 그대로(§3-가). 담당자·연락처·본문 칸은 받지 않는다.",
- "fetched": "2026-11-10 13:02",
+ "fetched": "2026-12-06 12:01",
  "recruit": {
   "source": "15125273",
-  "scanned": 495,
-  "got": 495,
-  "n": 4,
+  "scanned": 579,
+  "got": 579,
+  "n": 1,
   "dropped": {
-   "기관 목록 밖": 491,
+   "기관 목록 밖": 578,
    "마감 지남": 0,
    "진행 아님": 0
   },
@@ -31,49 +31,13 @@
    "울산항만공사": 0,
    "인천국제공항공사": 0,
    "한국공항공사": 0,
-   "한국해양진흥공사": 1,
-   "대한무역투자진흥공사": 2,
+   "한국해양진흥공사": 0,
+   "대한무역투자진흥공사": 1,
    "한국무역보험공사": 0,
    "한국해양수산개발원": 0,
-   "한국해양교통안전공단": 1
+   "한국해양교통안전공단": 0
   },
   "items": [
-   {
-    "recrutPblntSn": "306304",
-    "recrutPbancTtl": "2026년도 제5차 신규직원(정규직) 채용",
-    "instNm": "한국해양교통안전공단",
-    "recrutSeNm": "신입+경력",
-    "hireTypeNmLst": "정규직",
-    "ncsCdNmLst": "경영.회계.사무,운전.운송,기계",
-    "workRgnNmLst": "인천,충남,전북",
-    "pbancBgngYmd": "20261026",
-    "pbancEndYmd": "20261110",
-    "srcUrl": "https://komsa.ncsplus.co.kr/"
-   },
-   {
-    "recrutPblntSn": "306364",
-    "recrutPbancTtl": "한국해양진흥공사 2026년 전문계약직 채용",
-    "instNm": "한국해양진흥공사",
-    "recrutSeNm": "경력",
-    "hireTypeNmLst": "비정규직",
-    "ncsCdNmLst": "경영.회계.사무,금융.보험,건설,정보통신",
-    "workRgnNmLst": "부산",
-    "pbancBgngYmd": "20261104",
-    "pbancEndYmd": "20261118",
-    "srcUrl": "http://kobc1.scout.co.kr"
-   },
-   {
-    "recrutPblntSn": "306618",
-    "recrutPbancTtl": "Invest KOREA 대표 채용",
-    "instNm": "대한무역투자진흥공사",
-    "recrutSeNm": "경력",
-    "hireTypeNmLst": "무기계약직",
-    "ncsCdNmLst": "사업관리,경영.회계.사무",
-    "workRgnNmLst": "서울",
-    "pbancBgngYmd": "20261102",
-    "pbancEndYmd": "20261119",
-    "srcUrl": "https://kotra.careerlink.kr/"
-   },
    {
     "recrutPblntSn": "302097",
     "recrutPbancTtl": "2026년 하반기 체험형 청년인턴(장애인 전형) 모집",
@@ -90,12 +54,12 @@
  },
  "support": {
   "source": "15157820",
-  "scanned": 160,
-  "got": 160,
-  "n": 52,
+  "scanned": 111,
+  "got": 111,
+  "n": 42,
   "dropped": {
    "분야 수출 아님": 0,
-   "지역 낱값 없음(서울·인천·경기·전국)": 108,
+   "지역 낱값 없음(서울·인천·경기·전국)": 69,
    "마감 지남": 0
   },
   "regions": [
@@ -105,468 +69,353 @@
    "전국"
   ],
   "region_n": {
-   "서울": 38,
-   "인천": 38,
-   "경기": 44,
+   "서울": 33,
+   "인천": 32,
+   "경기": 33,
    "전국": 0
   },
   "region_dist": {
    "by_sido": {
-    "경북": 50,
-    "부산": 48,
-    "강원": 47,
-    "경남": 46,
-    "충북": 44,
-    "경기": 44,
-    "전북": 41,
-    "충남": 40,
-    "울산": 39,
-    "인천": 38,
-    "서울": 38,
-    "대전": 38,
-    "대구": 37,
-    "전남광주": 37,
-    "제주": 37,
-    "세종": 35,
-    "전남": 15,
-    "광주": 13
+    "경북": 39,
+    "충북": 37,
+    "부산": 37,
+    "강원": 37,
+    "경남": 36,
+    "경기": 33,
+    "서울": 33,
+    "인천": 32,
+    "충남": 32,
+    "제주": 31,
+    "전북": 30,
+    "대전": 30,
+    "대구": 30,
+    "울산": 29,
+    "세종": 29,
+    "전남광주": 27,
+    "전남": 12,
+    "광주": 11
    },
    "no_sido_tag": 0
   },
   "items": [
    {
-    "pblancId": "PBLN_000000000127471",
-    "pblancNm": "2026년 중국 로컬유통망 연계 소비재 입점 사업 참가업체 모집 공고",
-    "jrsdInsttNm": "산업통상부",
-    "excInsttNm": "대한무역투자진흥공사",
+    "pblancId": "PBLN_000000000128064",
+    "pblancNm": "2026년 K-브랜드 정부인증제도 참여기업 모집 추가 공고",
+    "jrsdInsttNm": "지식재산처",
+    "excInsttNm": "한국지식재산보호원",
     "pldirSportRealmLclasCodeNm": "수출",
     "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-10-19 ~ 2026-11-10",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127471",
-    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,샘플무료,Happy Farm,산업통상부,2026,유통망,입점,품평회,대한무역투자진흥공사,식품기업,중국,소비재",
+    "reqstBeginEndDe": "2026-11-19 ~ 2026-12-07",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128064",
+    "hashtags": "기술,수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,지식재산처,정부인증제도,정품인증기술,한국조폐공사,2026,K-브랜드,실태조사,모니터링,한국지식재산보호원,중견기업,중소기업",
     "regions": [
      "서울",
      "인천",
      "경기"
     ],
-    "_end": "20261110"
+    "_end": "20261207"
    },
    {
-    "pblancId": "PBLN_000000000127561",
-    "pblancNm": "[인천] 2026년 해외전시회 개별참가 지원사업 참가업체 추가모집 공고",
-    "jrsdInsttNm": "인천광역시",
-    "excInsttNm": "인천테크노파크",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-10-28 ~ 2026-11-10",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127561",
-    "hashtags": "수출,인천,해외전시회개별참가,2026,전시통역비,부스장치비,샘플운송비,부스임차료,통역,해외전시회,인천테크노파크,중소제조기업,제조기업,인천광역시,제조업,중소기업,제물포구,영종구,강화군,옹진군",
-    "regions": [
-     "인천"
-    ],
-    "_end": "20261110"
-   },
-   {
-    "pblancId": "PBLN_000000000127741",
-    "pblancNm": "미국 월마트 PB(자체 브랜드) 소싱 상담회  참가기업 모집 공고",
-    "jrsdInsttNm": "산업통상부",
-    "excInsttNm": "대한무역투자진흥공사",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-11-04 ~ 2026-11-11",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127741",
-    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,2026,대한무역투자진흥공사,산업통상부,월마트,Walmart,퍼스널케어,헤어케어,바디케어,로션,뷰티,B2B,소싱상담회,PB,자체 브랜드",
-    "regions": [
-     "서울",
-     "인천",
-     "경기"
-    ],
-    "_end": "20261111"
-   },
-   {
-    "pblancId": "PBLN_000000000127757",
-    "pblancNm": "2026년 2차 유망수출품목발굴 지원사업 참여기업 모집 추가 연장 공고",
-    "jrsdInsttNm": "방위사업청",
-    "excInsttNm": "국방기술진흥연구소",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-11-05 ~ 2026-11-12",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127757",
-    "hashtags": "기술,수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,유망수출품목발굴,2026,해외성능시현,방산업체,구성품,해외인증획득,완제품,방위산업,방위사업청,국방기술진흥연구소,부품,소프트웨어,중견,연구개발,수출컨설팅,중견기업,중소기업",
-    "regions": [
-     "서울",
-     "인천",
-     "경기"
-    ],
-    "_end": "20261112"
-   },
-   {
-    "pblancId": "PBLN_000000000127584",
-    "pblancNm": "[경기] 고양시 2026년 DXㆍICT 일본 투자유치 특화사업 참가기업 모집 공고",
-    "jrsdInsttNm": "경기도",
-    "excInsttNm": "고양산업진흥원",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-10-29 ~ 2026-11-12",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127584",
-    "hashtags": "수출,경기,2026,일본진출,고양산업진흥원,고양시,비즈니스,투자기관,기업,네트워킹,DX,ICT,경기도,일본",
-    "regions": [
-     "경기"
-    ],
-    "_end": "20261112"
-   },
-   {
-    "pblancId": "PBLN_000000000127188",
-    "pblancNm": "2026년 3차 해외규격인증획득지원사업(일반지원) 참여기업 모집 공고",
-    "jrsdInsttNm": "중소벤처기업부",
-    "excInsttNm": "한국화학융합시험연구원",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-10-14 ~ 2026-11-13",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127188",
-    "hashtags": "기술,수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,2026,인증획득비용,시험,해외규격인증,한국화학융합시험연구원,글로벌강소기업,인증,컨설팅,중소벤처기업부,중소기업",
-    "regions": [
-     "서울",
-     "인천",
-     "경기"
-    ],
-    "_end": "20261113"
-   },
-   {
-    "pblancId": "PBLN_000000000127403",
-    "pblancNm": "2027년 논산세계딸기산업엑스포 수출상담회 참가기업 추가모집 공고",
-    "jrsdInsttNm": "충청남도",
-    "excInsttNm": "직접수행",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-10-21 ~ 2026-11-13",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127403",
-    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,딸기산업,논산세계딸기산업엑스포,식품가공품,2026,신선농산물,딸기,푸드테크,농기자재,비즈니스상담,농업,수출상담회,농식품,글로벌,해외바이어,충청남도,직접수행",
-    "regions": [
-     "서울",
-     "인천",
-     "경기"
-    ],
-    "_end": "20261113"
-   },
-   {
-    "pblancId": "PBLN_000000000127490",
-    "pblancNm": "2027년 미국 샌프란시스코 정보보안 전시회 (RSA Conference) 한국관 참가기업 모집 공고",
-    "jrsdInsttNm": "산업통상부",
-    "excInsttNm": "대한무역투자진흥공사",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-10-27 ~ 2026-11-13",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127490",
-    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,무선,DB보안,미국전시,RSAC,산업통상부,2026,RSA,물리보안,해외전시,정보보안,바이러스,백신,정보보호,미국,보안,시스템,모바일,대한무역투자진흥공사,네트워크",
-    "regions": [
-     "서울",
-     "인천",
-     "경기"
-    ],
-    "_end": "20261113"
-   },
-   {
-    "pblancId": "PBLN_000000000127600",
-    "pblancNm": "[경기] 이천시 2026년 하반기 수출물류비 지원사업 참여기업 추가 모집 공고",
-    "jrsdInsttNm": "경기도",
-    "excInsttNm": "경기도경제과학진흥원",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-10-29 ~ 2026-11-13",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127600",
-    "hashtags": "금융,수출,경기,2026,샘플배송비,국내운송비,항공운임,국제운송비,배송비,해상운임,컨테이너,수출물류비,이천시,운송비,경기도경제과학진흥원,경기도,제조업,중소기업",
-    "regions": [
-     "경기"
-    ],
-    "_end": "20261113"
-   },
-   {
-    "pblancId": "PBLN_000000000127451",
-    "pblancNm": "2027년 튀르키예 이스탄불 의료기기 전시회(Expomed Eurasia) 한국관 참가기업 모집 공고",
-    "jrsdInsttNm": "산업통상부",
-    "excInsttNm": "대한무역투자진흥공사",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-10-26 ~ 2026-11-16",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127451",
-    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,EXPOMED,2026,소모품,의료용,튀르키예,이스탄불,해외전시회,전시회,의료기기,대한무역투자진흥공사,산업통상부",
-    "regions": [
-     "서울",
-     "인천",
-     "경기"
-    ],
-    "_end": "20261116"
-   },
-   {
-    "pblancId": "PBLN_000000000127713",
-    "pblancNm": "2026년 K-BUSINESS DAY(글로벌 해외바이어 초청 수출상담회) 참여기업 모집 공고",
+    "pblancId": "PBLN_000000000128171",
+    "pblancNm": "2027년 중국 광저우 국제치과전시회(DSC 2027) 수출컨소시엄 국고지원 참가기업 모집 공고",
     "jrsdInsttNm": "중소벤처기업부",
     "excInsttNm": "중소기업중앙회",
     "pldirSportRealmLclasCodeNm": "수출",
     "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-11-04 ~ 2026-11-17",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127713",
-    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,K-BUSINESS DAY,2026,현장컨설팅,샘플발송비,인플루언서,상담부스,쇼케이스,인터뷰,수출상담회,중소기업중앙회,해외바이어,중소벤처기업부,바이어",
+    "reqstBeginEndDe": "2026-11-26 ~ 2026-12-07",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128171",
+    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,치과기계류,DCS,2026,약품,소모품,광저우,기구,치과기자재,치과,중소기업중앙회,중소벤처기업부,중국,중소기업",
     "regions": [
      "서울",
      "인천",
      "경기"
     ],
-    "_end": "20261117"
+    "_end": "20261207"
    },
    {
-    "pblancId": "PBLN_000000000127707",
-    "pblancNm": "2027년 독일 하노버 산업전시회 (Hannover Messe) 한국관(기계분야) 참가기업 모집 공고",
-    "jrsdInsttNm": "산업통상부",
-    "excInsttNm": "대한무역투자진흥공사",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-11-04 ~ 2026-11-17",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127707",
-    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,자동화핵심모듈,지능형자동화,AI 품질검사,AI Agent,독일하노버산업전시회,독일하노버산업,하노버메쎄,첨단제조장비,AI인프라,산업통상부,2026,산업AI,자율제조,산업데이터,제조AI,한국산업지능화협회,정밀기계,산업,핵심부품,하노버,스마트팩토리,독일,대한무역투자진흥공사,전시회,박람회,디지털트윈,기계",
-    "regions": [
-     "서울",
-     "인천",
-     "경기"
-    ],
-    "_end": "20261117"
-   },
-   {
-    "pblancId": "PBLN_000000000127709",
-    "pblancNm": "2027년 독일 하노버 산업전시회 (Hannover Messe) 한국관(로봇분야) 참가기업 모집 공고",
-    "jrsdInsttNm": "산업통상부",
-    "excInsttNm": "대한무역투자진흥공사",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-11-04 ~ 2026-11-17",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127709",
-    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,산업에너지,진공,공기압축,산업공학,독일하노버산업전시회,독일하노버산업,하노버메쎄,산업통상부,2026,한국베어링산업협회,디지털솔루션,구동,제조AI,동력,산업전,혁신,산업,하노버,연구,스마트제조,자동화,독일,대한무역투자진흥공사,전시회,박람회,디지털트윈,기계",
-    "regions": [
-     "서울",
-     "인천",
-     "경기"
-    ],
-    "_end": "20261117"
-   },
-   {
-    "pblancId": "PBLN_000000000127706",
-    "pblancNm": "2027년 일본 도쿄 뷰티월드 재팬 전시회 (beautyworld Japan Tokyo 2027) 한국관 참가기업 모집 공고",
-    "jrsdInsttNm": "산업통상부",
-    "excInsttNm": "대한무역투자진흥공사",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-11-05 ~ 2026-11-19",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127706",
-    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,바디용품,핸드크림,뷰티월드 재팬,도쿄 뷰티월드,산업통상부,2026,헤어케어,속눈썹,ODM,마스크팩,OEM,네일,향수,대한무역투자진흥공사,패키징,전시회,박람회,코스메틱,스킨케어,화장품,일본,국제뷰티산업교역협회",
-    "regions": [
-     "서울",
-     "인천",
-     "경기"
-    ],
-    "_end": "20261119"
-   },
-   {
-    "pblancId": "PBLN_000000000127624",
-    "pblancNm": "2026년 2차 K-푸드 콜드풀링 시범사업 이용업체 모집 공고",
-    "jrsdInsttNm": "농림축산식품부",
-    "excInsttNm": "한국농수산식품유통공사",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-10-30 ~ 2026-11-20",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127624",
-    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,2026,한국농수산식품유통공사,중동,농식품,수출업체,냉장,냉동,농산물,식품,LCL,컨테이너,해외운송,농림축산식품부",
-    "regions": [
-     "서울",
-     "인천",
-     "경기"
-    ],
-    "_end": "20261120"
-   },
-   {
-    "pblancId": "PBLN_000000000127785",
-    "pblancNm": "2026년 ICT 중소기업 글로벌 진출 지원사업 추가 공고",
-    "jrsdInsttNm": "과학기술정보통신부",
-    "excInsttNm": "한국전파진흥협회",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-11-09 ~ 2026-11-20",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127785",
-    "hashtags": "금융,기술,수출,경영,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,해외인증획득,해외시장진출,글로벌진출,국립전파연구원,ICT,과학기술정보통신부,한국전파진흥협회,컨설팅,중소기업,2026,해외규격인증획득,인증",
-    "regions": [
-     "서울",
-     "인천",
-     "경기"
-    ],
-    "_end": "20261120"
-   },
-   {
-    "pblancId": "PBLN_000000000127656",
-    "pblancNm": "2026년 하얼빈 빙설축제 유망 소비재 판촉전 모집 공고",
-    "jrsdInsttNm": "산업통상부",
-    "excInsttNm": "대한무역투자진흥공사",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-11-02 ~ 2026-11-20",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127656",
-    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,겨울,방한용품,선크림,보습제,빙등제,빙설축제,산업통상부,2026,간식,하얼빈,판촉전,오프라인,입점,대한무역투자진흥공사,건강기능식품,중국,소비재,해외마케팅,온라인",
-    "regions": [
-     "서울",
-     "인천",
-     "경기"
-    ],
-    "_end": "20261120"
-   },
-   {
-    "pblancId": "PBLN_000000000127664",
-    "pblancNm": "2026년 해외 온라인 플랫폼 판로지원 사업 참여 소상공인 통합 공고",
+    "pblancId": "PBLN_000000000128092",
+    "pblancNm": "2026년 2차 해외 온라인 플랫폼 판로지원 사업 참여 소상공인 통합 공고",
     "jrsdInsttNm": "중소벤처기업부",
     "excInsttNm": "소상공인시장진흥공단",
     "pldirSportRealmLclasCodeNm": "수출",
     "trgetNm": "소상공인",
-    "reqstBeginEndDe": "2026-11-03 ~ 2026-11-20",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127664",
+    "reqstBeginEndDe": "2026-11-24 ~ 2026-12-08",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128092",
     "hashtags": "수출,경영,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,물류일괄대행,O2O기획전,통관대응,2026,플랫폼진출,운송,해외온라인,물류,콘텐츠제작,입점,소상공인시장진흥공단,지재권,컨설팅,중소벤처기업부,마케팅,특허,소상공인",
     "regions": [
      "서울",
      "인천",
      "경기"
     ],
-    "_end": "20261120"
+    "_end": "20261208"
    },
    {
-    "pblancId": "PBLN_000000000127742",
-    "pblancNm": "2027년 JPMHC 연계 글로벌 IR 피칭 및 비즈니스 파트너링 참가기업 모집 공고",
+    "pblancId": "PBLN_000000000128232",
+    "pblancNm": "2027년 글로벌 의료기기 수출상담회 (Global Medical Equipment Plaza, GMEP 2027) 참가기업 모집 공고",
     "jrsdInsttNm": "산업통상부",
     "excInsttNm": "대한무역투자진흥공사",
     "pldirSportRealmLclasCodeNm": "수출",
     "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-11-06 ~ 2026-11-20",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127742",
-    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,컨실팅,JP Morgan,Conference,Healthcare,산업통상부,2026,제약바이오,IR피칭,파트너링,컨퍼런스,오픈이노베이션,제약,대한무역투자진흥공사,네트워킹,헬스케어,투자유치,바이오,중견기업,중소기업",
+    "reqstBeginEndDe": "2026-12-01 ~ 2026-12-08",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128232",
+    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,산업통상부,2026,GMEP,디지털헬스,비즈니스상담회,쇼케이스,수출상담회,대한무역투자진흥공사,글로벌,헬스케어,바이오,컨설팅,의료기기",
     "regions": [
      "서울",
      "인천",
      "경기"
     ],
-    "_end": "20261120"
+    "_end": "20261208"
    },
    {
-    "pblancId": "PBLN_000000000127763",
-    "pblancNm": "2027년 노르웨이 오슬로 선박 전시회(Nor-Shipping 2027) 한국관 운영 참가기업 모집 공고",
+    "pblancId": "PBLN_000000000127912",
+    "pblancNm": "2026년 K-푸드 콜드풀링 시범사업 이용업체 모집 변경 공고",
+    "jrsdInsttNm": "농림축산식품부",
+    "excInsttNm": "한국농수산식품유통공사",
+    "pldirSportRealmLclasCodeNm": "수출",
+    "trgetNm": "중소기업",
+    "reqstBeginEndDe": "2026-11-12 ~ 2026-12-10",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127912",
+    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,LCL,2026,해외운송,냉장,냉동,컨테이너,수출업체,농산물,중동,농식품,한국농수산식품유통공사,식품,농림축산식품부",
+    "regions": [
+     "서울",
+     "인천",
+     "경기"
+    ],
+    "_end": "20261210"
+   },
+   {
+    "pblancId": "PBLN_000000000128055",
+    "pblancNm": "2026년 소방산업체 시제품 및 인증시료 운송비 지원사업 참가업체 모집 공고",
+    "jrsdInsttNm": "소방청",
+    "excInsttNm": "한국소방산업기술원",
+    "pldirSportRealmLclasCodeNm": "수출",
+    "trgetNm": "중소기업",
+    "reqstBeginEndDe": "2026-11-23 ~ 2026-12-11",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128055",
+    "hashtags": "기술,수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,인증시료,2026,소방산업체,통관대행,한국소방산업기술원,소방청,수수료,운송비,시제품",
+    "regions": [
+     "서울",
+     "인천",
+     "경기"
+    ],
+    "_end": "20261211"
+   },
+   {
+    "pblancId": "PBLN_000000000128228",
+    "pblancNm": "2027년 국제식품박람회 임산물 참가업체 모집 공고",
+    "jrsdInsttNm": "농림축산식품부",
+    "excInsttNm": "한국농수산식품유통공사",
+    "pldirSportRealmLclasCodeNm": "수출",
+    "trgetNm": "중소기업",
+    "reqstBeginEndDe": "2026-12-01 ~ 2026-12-11",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128228",
+    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,2026,운송통관비,국제식품박람회,전시부스,비품,수출업체,임차비,임산물,한국농수산식품유통공사,농림축산식품부",
+    "regions": [
+     "서울",
+     "인천",
+     "경기"
+    ],
+    "_end": "20261211"
+   },
+   {
+    "pblancId": "PBLN_000000000127884",
+    "pblancNm": "2027년 미국 바이오 전시회 (BIO USA 2027)한국관 참가기업 모집 공고",
     "jrsdInsttNm": "산업통상부",
     "excInsttNm": "대한무역투자진흥공사",
     "pldirSportRealmLclasCodeNm": "수출",
     "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-11-09 ~ 2026-11-20",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127763",
-    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,한국조선해양기자재협동조합,2026,오슬로,엔진부품,단체참가,한국관,국제,조선기자재,노르웨이,조선,조선해양,해외전시회,선박,친환경선박,전시회,해양,KOTRA,대한무역투자진흥공사,산업통상부",
+    "reqstBeginEndDe": "2026-11-12 ~ 2026-12-11",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127884",
+    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,2026,바이오,의약품,임상치료제,신약개발,헬스케어,디지털서비스,전시회,미국,한국바이오협회,BIO USA,대한무역투자진흥공사,산업통상부",
     "regions": [
      "서울",
      "인천",
      "경기"
     ],
-    "_end": "20261120"
+    "_end": "20261211"
    },
    {
-    "pblancId": "PBLN_000000000127658",
-    "pblancNm": "2027년 브라질 상파울루 자동차부품 전시회 (Automec) 한국관 참가기업 모집 공고",
+    "pblancId": "PBLN_000000000128195",
+    "pblancNm": "2027년 상반기 국제식품박람회(개별) 수산식품 참가업체 모집 공고",
+    "jrsdInsttNm": "해양수산부",
+    "excInsttNm": "한국농수산식품유통공사",
+    "pldirSportRealmLclasCodeNm": "수출",
+    "trgetNm": "중소기업",
+    "reqstBeginEndDe": "2026-11-27 ~ 2026-12-11",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128195",
+    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,과달라하라,2026,타이베이,영국,마닐라,국제식품박람회,시드니,UAE,상하이,토론토,호치민,쿠알라룸푸르,부스비,홍콩,필리핀,두바이,대만,호주,뉴욕,수출업체,말레이시아,미국,멕시코,도쿄,싱가포르,독일,가공업체,장치비,캐나다,한국농수산식품유통공사,해양수산부,전시회,중국,베트남,수산식품,일본,런던,쾰른",
+    "regions": [
+     "서울",
+     "인천",
+     "경기"
+    ],
+    "_end": "20261211"
+   },
+   {
+    "pblancId": "PBLN_000000000128192",
+    "pblancNm": "2027년 상반기 국제식품박람회(종합) 통합한국관 수산식품 참가업체 모집 공고",
+    "jrsdInsttNm": "해양수산부",
+    "excInsttNm": "한국농수산식품유통공사",
+    "pldirSportRealmLclasCodeNm": "수출",
+    "trgetNm": "중소기업",
+    "reqstBeginEndDe": "2026-11-27 ~ 2026-12-11",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128192",
+    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,과달라하라,2026,타이베이,상파울루,생산업체,영국,UAE,상하이,토론토,부스비,한국관,브라질,두바이,대만,수출업체,멕시코,도쿄,싱가포르,장치비,캐나다,한국농수산식품유통공사,해양수산부,전시회,중국,런던,식품박람회,운송통관비,비품임차비,통역원,부스운영",
+    "regions": [
+     "서울",
+     "인천",
+     "경기"
+    ],
+    "_end": "20261211"
+   },
+   {
+    "pblancId": "PBLN_000000000128190",
+    "pblancNm": "2027년 상반기 무역지원센터 연계 국제박람회(일본 오사카ㆍ호주 멜버른ㆍ케냐 나이로비) 참가업체 모집 공고",
+    "jrsdInsttNm": "해양수산부",
+    "excInsttNm": "수협중앙회",
+    "pldirSportRealmLclasCodeNm": "수출",
+    "trgetNm": "중소기업",
+    "reqstBeginEndDe": "2026-11-27 ~ 2026-12-11",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128190",
+    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,2026,나이로비,케냐,멜버른,생산업체,홍보부스,오사카,국제수산박람회,호주,수출업체,가공업체,수협중앙회,해양수산부,박람회,수산식품,일본,바이어,상담",
+    "regions": [
+     "서울",
+     "인천",
+     "경기"
+    ],
+    "_end": "20261211"
+   },
+   {
+    "pblancId": "PBLN_000000000128189",
+    "pblancNm": "2027년 상반기 한국관 운영 국제수산박람회(보스턴ㆍ바르셀로나ㆍ방콕ㆍ도쿄) 참가업체 모집 공고",
+    "jrsdInsttNm": "해양수산부",
+    "excInsttNm": "수협중앙회",
+    "pldirSportRealmLclasCodeNm": "수출",
+    "trgetNm": "중소기업",
+    "reqstBeginEndDe": "2026-11-27 ~ 2026-12-11",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128189",
+    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,2026,생산업체,바르셀로나,보스턴,부스비,방콕,한국관,국제수산박람회,수출업체,도쿄,가공업체,장치비,수협중앙회,해양수산부,전시회",
+    "regions": [
+     "서울",
+     "인천",
+     "경기"
+    ],
+    "_end": "20261211"
+   },
+   {
+    "pblancId": "PBLN_000000000128210",
+    "pblancNm": "2027년 일본 도쿄 기계 요소 기술 전시회(M-TECH Tokyo) 한국관 참가기업 모집 공고(한국금형산업진흥회)",
     "jrsdInsttNm": "산업통상부",
     "excInsttNm": "대한무역투자진흥공사",
     "pldirSportRealmLclasCodeNm": "수출",
     "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-11-02 ~ 2026-11-20",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127658",
-    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,2026,유지보수제품,정비기기,디렉토리제작비,상파울루,액세서리,현장지원,행정,브라질,부스임차료,자동차부품,장치비,운송비,홍보,전시회,마케팅,대한무역투자진흥공사,산업통상부",
+    "reqstBeginEndDe": "2026-11-30 ~ 2026-12-14",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128210",
+    "hashtags": "기술,수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,M-tech,산업통상부,2026,한국베어링산업협회,Tokyo,기계요소,베어링,시험장비,측정장비,3D프린터,금형,IoT,도쿄,가공,AR,VR,해외전시회,공작기계,대한무역투자진흥공사,기계부품,전시회,기계,일본",
     "regions": [
      "서울",
      "인천",
      "경기"
     ],
-    "_end": "20261120"
+    "_end": "20261214"
    },
    {
-    "pblancId": "PBLN_000000000117502",
-    "pblancNm": "[경기] 부천시 2026년 EMS 수출물류비 지원사업 참가기업 모집 공고",
-    "jrsdInsttNm": "경기도",
-    "excInsttNm": "부천산업진흥원",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-01-15 ~ 2026-11-20",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117502",
-    "hashtags": "수출,경기,2026,경기도,부천시,부천우체국,부천산업진흥원,중소기업,수출물류비,EMS,우체국EMS,우체국,경인지방우정청",
-    "regions": [
-     "경기"
-    ],
-    "_end": "20261120"
-   },
-   {
-    "pblancId": "PBLN_000000000126490",
-    "pblancNm": "2026년 K-소비재 수출기업 대상 한류편승행위 대응 지원사업 참여기업 모집 변경 공고",
-    "jrsdInsttNm": "지식재산처",
-    "excInsttNm": "한국지식재산보호원",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-09-14 ~ 2026-11-27",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126490",
-    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,한류편승행위,지식재산처,2026,지식재산보호,업무수행,K-소비재,비용,상표,수출기업,한국지식재산보호원,지식재산권,디자인,중견기업,중소기업",
-    "regions": [
-     "서울",
-     "인천",
-     "경기"
-    ],
-    "_end": "20261127"
-   },
-   {
-    "pblancId": "PBLN_000000000127265",
-    "pblancNm": "2026년 온라인수출플랫폼 사업 수출계약 대응 지원 참여기업 모집 공고",
-    "jrsdInsttNm": "중소벤처기업부",
-    "excInsttNm": "중소벤처기업진흥공단",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-04-06 ~ 2026-11-30",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127265",
-    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,GobizKorea,2026,무역전문가,유효성검증,온라인수출플랫폼,B2B,무역실무,중소벤처기업진흥공단,해외바이어,중소벤처기업부,중소기업",
-    "regions": [
-     "서울",
-     "인천",
-     "경기"
-    ],
-    "_end": "20261130"
-   },
-   {
-    "pblancId": "PBLN_000000000124978",
-    "pblancNm": "2026년 해외규격인증획득지원사업(전략지원) 참여기업 모집 변경 공고",
-    "jrsdInsttNm": "중소벤처기업부",
-    "excInsttNm": "한국화학융합시험연구원",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-01-30 ~ 2026-11-30",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124978",
-    "hashtags": "기술,수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,2026,인증획득비용,해외규격인증획득,시험,해외규격인증,한국화학융합시험연구원,글로벌강소기업,인증,컨설팅,중소벤처기업부,중소기업",
-    "regions": [
-     "서울",
-     "인천",
-     "경기"
-    ],
-    "_end": "20261130"
-   },
-   {
-    "pblancId": "PBLN_000000000117546",
-    "pblancNm": "미국 관세정책 대응 심층컨설팅 지원사업 공고",
+    "pblancId": "PBLN_000000000128209",
+    "pblancNm": "2027년 일본 도쿄 기계 요소 기술 전시회(M-TECH Tokyo) 한국관 참가기업 모집 공고(한국베어링산업협회)",
     "jrsdInsttNm": "산업통상부",
     "excInsttNm": "대한무역투자진흥공사",
     "pldirSportRealmLclasCodeNm": "수출",
     "trgetNm": "중소기업",
-    "reqstBeginEndDe": "2026-01-12 ~ 2026-11-30",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000117546",
-    "hashtags": "수출,경영,서울,부산,대구,인천,광주,대전,울산,세종,경기,강원,충북,충남,전북,전남,경북,경남,제주,검증대응,사전심사,산업통상부,2026,원산지판정,미국,대한무역투자진흥공사,전문가,컨설팅",
+    "reqstBeginEndDe": "2026-11-30 ~ 2026-12-14",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128209",
+    "hashtags": "기술,수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,M-tech,스크류,산업통상부,2026,한국베어링산업협회,제조DX,Tokyo,기계요소기술,기계요소,베어링,자동화기술,산업기술,유지,보수,모터,도쿄,장비,해외전시회,대한무역투자진흥공사,전시회,기계,의료기기,일본",
     "regions": [
      "서울",
      "인천",
      "경기"
     ],
-    "_end": "20261130"
+    "_end": "20261214"
+   },
+   {
+    "pblancId": "PBLN_000000000128269",
+    "pblancNm": "MWC 2027 - 4YFN 한국 공동관 참가기업 모집 공고",
+    "jrsdInsttNm": "산업통상부",
+    "excInsttNm": "한국무역협회",
+    "pldirSportRealmLclasCodeNm": "수출",
+    "trgetNm": "창업벤처",
+    "reqstBeginEndDe": "2026-11-30 ~ 2026-12-15",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128269",
+    "hashtags": "기술,수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,MWC 2027,산업통상부,2026,바르셀로나,스페인,네트워킹,해외진출,한국무역협회,전시회,박람회,스타트업,마케팅",
+    "regions": [
+     "서울",
+     "인천",
+     "경기"
+    ],
+    "_end": "20261215"
+   },
+   {
+    "pblancId": "PBLN_000000000128219",
+    "pblancNm": "[서울] 2027년 볼로냐 코스모프로프 전시회(CPBO 2027) 서울시 공동관 참가기업 모집 공고",
+    "jrsdInsttNm": "서울특별시",
+    "excInsttNm": "서울경제진흥원",
+    "pldirSportRealmLclasCodeNm": "수출",
+    "trgetNm": "중소기업",
+    "reqstBeginEndDe": "2026-12-03 ~ 2026-12-15",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128219",
+    "hashtags": "수출,서울,2026,서울경제진흥원,서울시,중소기업,서울특별시,볼로냐,코스모프로프,전시회,CPBO,뷰티분야,이탈리아,스킨케어,메이크업,스파,헤어,네일,부스임차,장치비,항공운송비,홍보물제작",
+    "regions": [
+     "서울"
+    ],
+    "_end": "20261215"
+   },
+   {
+    "pblancId": "PBLN_000000000128218",
+    "pblancNm": "[인천] 인천스타트업파크 부스트 스타트업(MWC 2027) 참가기업 모집 공고",
+    "jrsdInsttNm": "인천광역시",
+    "excInsttNm": "인천테크노파크",
+    "pldirSportRealmLclasCodeNm": "수출",
+    "trgetNm": "창업벤처",
+    "reqstBeginEndDe": "2026-12-01 ~ 2026-12-21",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128218",
+    "hashtags": "수출,인천,인천스타트업파크관,2026,유럽시장,부스조성,바르셀로나,스페인,바이오융합,4차산업,네트워킹,인천테크노파크,인천광역시,컨설팅,스타트업",
+    "regions": [
+     "인천"
+    ],
+    "_end": "20261221"
+   },
+   {
+    "pblancId": "PBLN_000000000128140",
+    "pblancNm": "2026년 1차 베트남 글로벌 로봇센터(GRC) 구축사업 지원과제 모집 공고",
+    "jrsdInsttNm": "산업통상부",
+    "excInsttNm": "한국로봇산업진흥원",
+    "pldirSportRealmLclasCodeNm": "수출",
+    "trgetNm": "중소기업",
+    "reqstBeginEndDe": "2026-12-15 ~ 2026-12-24",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128140",
+    "hashtags": "기술,수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,2026,한국로봇산업진흥원,베트남,글로벌,로봇센터,GRC,로봇산업,로봇조달,해외진출,산업통상부",
+    "regions": [
+     "서울",
+     "인천",
+     "경기"
+    ],
+    "_end": "20261224"
+   },
+   {
+    "pblancId": "PBLN_000000000128231",
+    "pblancNm": "2027년 상반기 무역상담회 참가업체 모집 공고",
+    "jrsdInsttNm": "해양수산부",
+    "excInsttNm": "수협중앙회",
+    "pldirSportRealmLclasCodeNm": "수출",
+    "trgetNm": "중소기업",
+    "reqstBeginEndDe": "2026-11-30 ~ 2026-12-28",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128231",
+    "hashtags": "수출,서울,부산,대구,인천,전남광주,대전,울산,세종,경기,강원,충북,충남,전북,경북,경남,제주,2026,대면,조사,무역상담회,수출업체,숙박비,통역,수협중앙회,상담회,해양수산부,홍보,비대면,수산식품,세미나",
+    "regions": [
+     "서울",
+     "인천",
+     "경기"
+    ],
+    "_end": "20261228"
    },
    {
     "pblancId": "PBLN_000000000124379",
@@ -739,38 +588,6 @@
     "_end": ""
    },
    {
-    "pblancId": "PBLN_000000000121208",
-    "pblancNm": "2026년 해외지사화사업 참여기업 모집 재수정 공고",
-    "jrsdInsttNm": "산업통상부",
-    "excInsttNm": "대한무역투자진흥공사",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "차수별 상이",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000121208",
-    "hashtags": "수출,서울,부산,대구,인천,광주,대전,울산,세종,경기,강원,충북,충남,전북,전남,경북,경남,제주,산업통상부,2026,현지화지원,세계한인무역협회,중소벤처기업진흥공단,대한무역투자진흥공사,해외진출,중견기업,마케팅,중소기업",
-    "regions": [
-     "서울",
-     "인천",
-     "경기"
-    ],
-    "_end": ""
-   },
-   {
-    "pblancId": "PBLN_000000000125720",
-    "pblancNm": "[경기] 2026년 농식품기업 수출 통관ㆍ검역 지원 컨설팅 수요기업 모집 공고(경기도 무역위기대응 K-Food 비관세장벽 해소지원사업)",
-    "jrsdInsttNm": "경기도",
-    "excInsttNm": "경기테크노파크",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "예산 소진시까지",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125720",
-    "hashtags": "수출,경영,경기,2026,물류통관,사전검토,K-Food,서류작성,라벨링,농식품,농업인,경기테크노파크,수출기업,지식재산권,경기도,컨설팅,중소기업",
-    "regions": [
-     "경기"
-    ],
-    "_end": ""
-   },
-   {
     "pblancId": "PBLN_000000000127494",
     "pblancNm": "[경기] 수원시 2026년 중소기업 수출용 자재 조달비 지원 참가기업 모집 공고(수출활성화 시범 추진 시책)",
     "jrsdInsttNm": "경기도",
@@ -846,21 +663,6 @@
     "_end": ""
    },
    {
-    "pblancId": "PBLN_000000000122611",
-    "pblancNm": "[경기] 평택시 2026년 물류비 지원사업 모집 공고",
-    "jrsdInsttNm": "경기도",
-    "excInsttNm": "평택산업진흥원",
-    "pldirSportRealmLclasCodeNm": "수출",
-    "trgetNm": "중소기업",
-    "reqstBeginEndDe": "예산 소진시까지",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000122611",
-    "hashtags": "수출,경기,2026,추가할증료,물류비용,내륙운송료,창고료,평택산업진흥원,평택시,우체국,국제특송,EMS,운송비,경기도,중소기업",
-    "regions": [
-     "경기"
-    ],
-    "_end": ""
-   },
-   {
     "pblancId": "PBLN_000000000120187",
     "pblancNm": "[서울] 2026년 수출보험ㆍ보증료 지원사업 수정 공고",
     "jrsdInsttNm": "서울특별시",
@@ -891,15 +693,15 @@
     "_end": ""
    },
    {
-    "pblancId": "PBLN_000000000125682",
-    "pblancNm": "[서울] 2026년 중동상황 대응 수출위기 극복 물류지원금 지원사업 모집 공고",
+    "pblancId": "PBLN_000000000128124",
+    "pblancNm": "[서울] 2026년 중동상황 대응 수출위기 극복 물류지원금 지원사업 추가 모집 공고",
     "jrsdInsttNm": "서울특별시",
     "excInsttNm": "서울경제진흥원",
     "pldirSportRealmLclasCodeNm": "수출",
     "trgetNm": "중소기업",
     "reqstBeginEndDe": "예산 소진시까지",
-    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125682",
-    "hashtags": "수출,서울,2026,서울특별시,서울경제진흥원,수출기업,중소기업,중동,유럽,아프리카,물류지원금,수출위기극복,중동상황대응,물류비",
+    "pblancUrl": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128124",
+    "hashtags": "수출,서울,물류지원금,2026,서울경제진흥원,인코텀즈,국제운송비,부대비용,중동,수출기업,서울특별시,중소기업",
     "regions": [
      "서울"
     ],
